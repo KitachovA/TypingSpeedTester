@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="container">
+            <h1>⌨️ Typing Speed Tester</h1>
+
+            <div class="sample-text" id="sampleText">
+
+            </div>
+
+            <input type="text" name="text" class="input-box">
+
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-label">WPM</div>
+                    <div class="stat-value" id="wpm">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Accuracy</div>
+                    <div class="stat-value" id="accuracy">0%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Correct Characters</div>
+                    <div class="stat-value" id="correct">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Total Characters</div>
+                    <div class="stat-value" id="total">0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Timer Display</div>
+                    <div class="stat-value" id="timer">0s</div>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn-start" id="startBtn">Start Test</button>
+                <button class="btn-reset hide" id="resetBtn">Reset</button>
+            </div>
+
+            <div class="message" id="message"></div>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
